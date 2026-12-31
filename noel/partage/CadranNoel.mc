@@ -6,7 +6,6 @@ import Toybox.WatchUi;
 
 //! Base des cadrans de Noël : jours restants, message du 25 et formes communes.
 class CadranNoel extends CadranAnime {
-    protected const ROUGE = 0xE5484D;
     protected const VERT = 0x2F9E63;
     protected const VERT_SOMBRE = 0x1F7A4B;
     protected const NEIGE = 0xF4FBFF;
@@ -40,14 +39,5 @@ class CadranNoel extends CadranAnime {
     protected function triangle(dc as Dc, x as Numeric, haut as Numeric, bas as Numeric, demi as Numeric, couleur as Number) as Void {
         dc.setColor(couleur, Graphics.COLOR_TRANSPARENT);
         dc.fillPolygon([[x, haut], [x + demi, bas], [x - demi, bas]]);
-    }
-
-    protected function etoile(dc as Dc, x as Numeric, y as Numeric, r as Numeric, couleur as Number) as Void {
-        var p = new [10] as Array<Graphics.Point2D>;
-        for (var i = 0; i < 10; i++) {
-            p[i] = polaire(x, y, i % 2 == 0 ? r : r * 0.45, i * 36);
-        }
-        dc.setColor(couleur, Graphics.COLOR_TRANSPARENT);
-        dc.fillPolygon(p);
     }
 }

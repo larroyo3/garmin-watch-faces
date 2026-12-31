@@ -193,8 +193,8 @@ if __name__ == "__main__":
 
     # ---- Nouvel An
     ACC = CHIFFRES + MAJ + " -"
-    for d in ("fetes/rebours", "fetes/disco", "fetes/gatsby", "noel/sapin", "noel/neige", "noel/renne",
-              "six-sept/mains", "six-sept/geste", "six-sept/neon", "six-sept/duel", "six-sept/foule"):
+    for d in ("fetes/rebours", "fetes/disco", "fetes/gatsby", "noel/neige",
+              "six-sept/geste", "six-sept/neon", "six-sept/duel", "six-sept/foule"):
         texte(d, "heure_veille", RC, 200, 60, CHIFFRES + ":", 4, 2)
         texte(d, "petit", RC, 700, 17, ACC, 7, 1.5)
     texte("fetes/rebours", "grand", ROND, 900, 74, CHIFFRES, 4)
@@ -204,11 +204,6 @@ if __name__ == "__main__":
     texte("fetes/disco", "heure", "Monoton-Regular.ttf", 400, 64, CHIFFRES + ":", 6)
     texte("fetes/gatsby", "heure", "Limelight-Regular.ttf", 400, 62, CHIFFRES + ":", 6)
     texte("fetes/gatsby", "romain", "Limelight-Regular.ttf", 400, 19, "IVXLCDM", 4, 4)
-    texte("six-sept/mains", "chiffres", ROND, 900, 104, "67", 4)
-    texte("six-sept/mains", "heure", ROND, 900, 38, CHIFFRES + ":", 4)
-    n = 76
-    main = mdi(0xF18B6, n)
-    icones("six-sept/mains", "mains", n, {"D": main, "G": main.transpose(Image.FLIP_LEFT_RIGHT)})
 
     # ---- 6-7
     for d, cap in (("geste", 31), ("neon", 30), ("duel", 27), ("foule", 28)):
@@ -218,10 +213,7 @@ if __name__ == "__main__":
     foule()
 
     # ---- Noël
-    texte("noel/sapin", "heure", ROND, 900, 66, CHIFFRES, 4)
     texte("noel/neige", "heure", ROND, 900, 58, CHIFFRES + ":", 4)
-    texte("noel/renne", "heure", ROND, 900, 36, CHIFFRES + ":", 4)
-    texte("noel/renne", "nez", ROND, 900, 25, CHIFFRES + "-", 4)
 
     texte("classiques/jauges", "heure", ROND, 900, 84, CHIFFRES, 4, 0)
     texte("classiques/jauges", "heure_veille", ROND, 200, 84, CHIFFRES, 4, 0)

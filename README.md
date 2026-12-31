@@ -10,7 +10,7 @@ They are built for the **vívoactive 6 only** and won't run on other Garmin mode
 2. Plug the watch into your computer with its USB cable.
 3. Copy the file into the `GARMIN/APPS` folder of the watch.
    - **Windows**: the watch shows up in File Explorer.
-   - **Mac**: quit Garmin Express, then use an MTP app such as [OpenMTP](https://openmtp.ganeshrvel.com).
+   - **Mac**: if you have the Android File Transfer app, it opens by itself when you plug in the watch. Otherwise, [OpenMTP](https://openmtp.ganeshrvel.com) does the same job. If the watch doesn't show up, quit Garmin Express first.
 4. Unplug the watch, hold a finger on the current face and pick the new one in the list.
 
 To remove a face, delete its file from the same folder. New versions don't install by themselves: copy the new file over the old one.
@@ -39,23 +39,21 @@ To choose the rings and their goals, hold a finger on the face and open its sett
 
 Because 2026 turns into 2027. At midnight the 6 fades and the 7 turns gold.
 
-| Hands | The Move | Neon |
-|:---:|:---:|:---:|
-| <img src="images/mains.gif" width="200" alt="A 6 and a 7 going up and down above two small hands"> | <img src="images/geste.gif" width="200" alt="Two arms, palms up, weighing a 6 and a 7"> | <img src="images/neon.gif" width="200" alt="Neon sign of two hands holding a 6 and a 7"> |
-| [Download](prg/mains.prg?raw=true) | [Download](prg/geste.prg?raw=true) | [Download](prg/neon.prg?raw=true) |
-
-| Duel | Crowd |
+| The Move | Neon |
 |:---:|:---:|
+| <img src="images/geste.gif" width="200" alt="Two arms, palms up, weighing a 6 and a 7"> | <img src="images/neon.gif" width="200" alt="Neon sign of two hands holding a 6 and a 7"> |
+| [Download](prg/geste.prg?raw=true) | [Download](prg/neon.prg?raw=true) |
+| **Duel** | **Crowd** |
 | <img src="images/duel.gif" width="200" alt="Screen split in two colours, each side pushed by a hand holding a 6 or a 7"> | <img src="images/foule.gif" width="200" alt="A crowd of raised hands under a 6 and a 7"> |
 | [Download](prg/duel.prg?raw=true) | [Download](prg/foule.prg?raw=true) |
 
 ### Christmas
 
-| Christmas Tree | Snow Globe | Red-Nosed Reindeer |
-|:---:|:---:|:---:|
-| <img src="images/sapin.gif" width="200" alt="Christmas tree between the hours and the minutes"> | <img src="images/neige.gif" width="200" alt="Snow falling on a small house at night"> | <img src="images/renne.gif" width="200" alt="Reindeer with a glowing red nose showing a number"> |
-| One more bauble lights up every day from 1 to 24 December | Raise your wrist to shake the snow | The nose counts the days until Christmas |
-| [Download](prg/sapin.prg?raw=true) | [Download](prg/neige.prg?raw=true) | [Download](prg/renne.prg?raw=true) |
+| Snow Globe |
+|:---:|
+| <img src="images/neige.gif" width="200" alt="Snow falling on a small house at night"> |
+| Raise your wrist to shake the snow. Counts the days until Christmas |
+| [Download](prg/neige.prg?raw=true) |
 
 Animations play for a few seconds when you raise your wrist, then the watch switches to a dim, thin clock to save battery and protect the screen.
 
