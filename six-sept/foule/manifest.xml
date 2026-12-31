@@ -3,6 +3,23 @@
     <iq:application id="3020584fc969416e838affb5d69201fe" type="watchface" name="@Strings.AppName" entry="FouleApp" launcherIcon="@Drawables.LauncherIcon" minApiLevel="5.0.0">
         <iq:products>
             <iq:product id="vivoactive6"/>
+            <iq:product id="vivoactive5"/>
+            <iq:product id="venu3s"/>
+            <iq:product id="venu441mm"/>
+            <iq:product id="fr70"/>
+            <iq:product id="fr165"/>
+            <iq:product id="fr165m"/>
+            <iq:product id="fr170"/>
+            <iq:product id="fr170m"/>
+            <iq:product id="fr57042mm"/>
+            <iq:product id="epix2pro42mm"/>
+            <iq:product id="marq2"/>
+            <iq:product id="marq2aviator"/>
+            <iq:product id="instinct3amoled45mm"/>
+            <iq:product id="descentg2"/>
+            <iq:product id="descentmk343mm"/>
+            <iq:product id="approachs50"/>
+            <iq:product id="approachs7042mm"/>
         </iq:products>
         <iq:permissions>
         </iq:permissions>
