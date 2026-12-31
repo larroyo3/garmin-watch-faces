@@ -70,3 +70,13 @@ Free to use, change and share, under the [MIT licence](LICENSE).
 The fonts and icons keep their own licences. Fonts: Nunito, Roboto Condensed, Monoton and Limelight (SIL Open Font License). Icons: Material Design Icons by Pictogrammers (Apache 2.0). Licence texts are in `outils/polices/licences`.
 
 Not affiliated with Garmin.
+
+## Made by
+
+I'm [Lucas Arroyo](https://github.com/larroyo3), a mobile developer in Lyon, working in Android and Kotlin Multiplatform. I made these watch faces for fun. Need a mobile app built? I take freelance projects through [Acyll Studios](https://acyllstudios.fr).
+
+## Support
+
+If one of these faces ended up on your wrist, consider buying me a coffee ☕
+
+<a target="_blank" href="https://buymeacoffee.com/acyll" style="display: inline-block;"><img src="https://img.shields.io/badge/Buy%20Me%20a%20Coffee-ffdd00?style=for-the-badge&logo=buy-me-a-coffee&logoColor=black" alt="BuyMeACoffee" height="40" /></a>
