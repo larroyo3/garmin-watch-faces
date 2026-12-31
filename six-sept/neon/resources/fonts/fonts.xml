@@ -1,0 +1,11 @@
+<fonts>
+    <font id="HeureVeille" filename="heure_veille.fnt" antialias="true"/>
+    <font id="Petit" filename="petit.fnt" antialias="true"/>
+    <font id="Heure" filename="heure.fnt" antialias="true"/>
+    <font id="Annee" filename="annee.fnt" antialias="true"/>
+    <font id="Halo1" filename="halo1.fnt" antialias="true"/>
+    <font id="Halo2" filename="halo2.fnt" antialias="true"/>
+    <font id="Halo3" filename="halo3.fnt" antialias="true"/>
+    <font id="Tube" filename="tube.fnt" antialias="true"/>
+    <font id="Coeur" filename="coeur.fnt" antialias="true"/>
+</fonts>

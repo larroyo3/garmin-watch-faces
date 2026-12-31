@@ -1,0 +1,5 @@
+# Compilation et clés
+bin/
+*.der
+*.pem
+__pycache__/

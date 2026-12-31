@@ -1,0 +1,6 @@
+<strings>
+    <string id="AppName">Jauges</string>
+    <string id="Jours">SUNMONTUEWEDTHUFRISAT</string>
+    <string id="Mois">JANFEBMARAPRMAYJUNJULAUGSEPOCTNOVDEC</string>
+    <string id="FormatDate">$1$, $3$ $2$</string>
+</strings>

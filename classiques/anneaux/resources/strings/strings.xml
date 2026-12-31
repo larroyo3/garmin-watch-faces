@@ -1,0 +1,23 @@
+<strings>
+    <string id="AppName">Anneaux</string>
+    <string id="Jours">SUNMONTUEWEDTHUFRISAT</string>
+    <string id="Mois">JANFEBMARAPRMAYJUNJULAUGSEPOCTNOVDEC</string>
+    <string id="FormatDate">$1$, $3$ $2$</string>
+    <string id="Decimale">.</string>
+    <string id="Reglages">Customize</string>
+    <string id="AnneauExt">Outer ring</string>
+    <string id="AnneauCentre">Middle ring</string>
+    <string id="AnneauInt">Inner ring</string>
+    <string id="ObjJour">Daily minutes goal</string>
+    <string id="ObjCalories">Calories goal</string>
+    <string id="ObjDistance">Distance goal</string>
+    <string id="Aucune">None</string>
+    <string id="Pas">Steps</string>
+    <string id="Semaine">Intensity min (week)</string>
+    <string id="Jour">Intensity min (day)</string>
+    <string id="BodyBattery">Body Battery</string>
+    <string id="Stress">Stress</string>
+    <string id="Calories">Calories</string>
+    <string id="Distance">Distance</string>
+    <string id="Batterie">Watch battery</string>
+</strings>

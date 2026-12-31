@@ -1,0 +1,9 @@
+<fonts>
+    <font id="Heure" filename="heure.fnt" antialias="true"/>
+    <font id="HeureVeille" filename="heure_veille.fnt" antialias="true"/>
+    <font id="Titre" filename="titre.fnt" antialias="true"/>
+    <font id="Valeur" filename="valeur.fnt" antialias="true"/>
+    <font id="InclineHaut" filename="incline_haut.fnt" antialias="true"/>
+    <font id="InclineBas" filename="incline_bas.fnt" antialias="true"/>
+    <font id="Icones" filename="icones.fnt" antialias="true"/>
+</fonts>

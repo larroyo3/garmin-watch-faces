@@ -1,0 +1,15 @@
+<strings>
+    <string id="AppName">Compte à rebours</string>
+    <string id="NomsJours">DIMLUNMARMERJEUVENSAM</string>
+    <string id="NomsMois">JANFÉVMARAVRMAIJUNJULAOÛSEPOCTNOVDÉC</string>
+    <string id="PlusQue">PLUS QUE</string>
+    <string id="Jours">JOURS</string>
+    <string id="Jour1">JOUR</string>
+    <string id="Heures">HEURES</string>
+    <string id="Heure1">HEURE</string>
+    <string id="Et">ET</string>
+    <string id="Minutes">MINUTES</string>
+    <string id="Secondes">SECONDES</string>
+    <string id="Bonne">BONNE</string>
+    <string id="Annee">ANNÉE</string>
+</strings>

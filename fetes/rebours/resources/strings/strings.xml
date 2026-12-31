@@ -1,0 +1,15 @@
+<strings>
+    <string id="AppName">Countdown</string>
+    <string id="NomsJours">SUNMONTUEWEDTHUFRISAT</string>
+    <string id="NomsMois">JANFEBMARAPRMAYJUNJULAUGSEPOCTNOVDEC</string>
+    <string id="PlusQue">ONLY</string>
+    <string id="Jours">DAYS</string>
+    <string id="Jour1">DAY</string>
+    <string id="Heures">HOURS</string>
+    <string id="Heure1">HOUR</string>
+    <string id="Et">AND</string>
+    <string id="Minutes">MINUTES</string>
+    <string id="Secondes">SECONDS</string>
+    <string id="Bonne">BONNE</string>
+    <string id="Annee">ANNÉE</string>
+</strings>

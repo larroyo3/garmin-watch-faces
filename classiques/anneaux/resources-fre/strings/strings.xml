@@ -1,0 +1,23 @@
+<strings>
+    <string id="AppName">Anneaux</string>
+    <string id="Jours">DIMLUNMARMERJEUVENSAM</string>
+    <string id="Mois">JANFÉVMARAVRMAIJUNJULAOÛSEPOCTNOVDÉC</string>
+    <string id="FormatDate">$1$ $2$ $3$</string>
+    <string id="Decimale">,</string>
+    <string id="Reglages">Réglages</string>
+    <string id="AnneauExt">Anneau extérieur</string>
+    <string id="AnneauCentre">Anneau central</string>
+    <string id="AnneauInt">Anneau intérieur</string>
+    <string id="ObjJour">Objectif min/jour</string>
+    <string id="ObjCalories">Objectif calories</string>
+    <string id="ObjDistance">Objectif distance</string>
+    <string id="Aucune">Aucune</string>
+    <string id="Pas">Pas</string>
+    <string id="Semaine">Min. intensives semaine</string>
+    <string id="Jour">Min. intensives jour</string>
+    <string id="BodyBattery">Body Battery</string>
+    <string id="Stress">Stress</string>
+    <string id="Calories">Calories</string>
+    <string id="Distance">Distance</string>
+    <string id="Batterie">Batterie montre</string>
+</strings>
